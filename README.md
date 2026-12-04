@@ -14,6 +14,6 @@ Girshick, R. (2015). Fast R-CNN. ICCV, pp. 1440–1448.
 ## Arquivos
 - `fast_rcnn_colab.ipynb`: código
 - `Fast_R-CNN_Pratico.pdf`: slides
-- `resultados/`: figuras e métricas
+Autor(es): Milena Ferreira e Agatha Scarton · Disciplina: Redes Neurais Artificiais com
+Aprendizado Profundo
 
-Autor(es): [seu nome] · Disciplina: [disciplina]
